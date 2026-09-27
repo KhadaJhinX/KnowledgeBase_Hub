@@ -1,0 +1,87 @@
+# ============================================================
+# 知源 · 企业知识库管理平台 —— Git 忽略规则
+# 推送至 Gitee：只提交源码与文档，虚拟环境、运行期数据、依赖一律不入库
+# （首次 `python run.py` 会自动重建数据库与演示数据）
+#
+# 必须入库的内容：app/、web/（含 vendor）、scripts/、datasets/、docs/（含测试截图）、
+#                eval/、legacy-node/（Node 参考实现，排除其 node_modules）、
+#                run.py、requirements.txt、package.json。
+# ============================================================
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# ---- 虚拟环境（可随时按 requirements.txt 重建）----
+.venv*/
+venv/
+env/
+ENV/
+
+# ---- 运行期数据：数据库 / WAL / 上传文件，均由程序自动重建 ----
+data/*
+!data/uploads/
+data/uploads/*
+!data/uploads/.gitkeep
+
+# ---- 日志与临时文件 ----
+*.log
+logs/
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# ---- Node（legacy-node 归档实现与验收脚本共用）----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/cache
+.yarn/install-state.gz
+
+# ---- 环境变量与密钥（KH_JWT_SECRET / KH_LLM_API_KEY 等，切勿入库）----
+.env
+.env.*
+!.env.example
+*.local
+
+# ---- 缓存（ruff / pytest / mypy / coverage）----
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# ---- 编辑器与 IDE ----
+.idea/
+.vscode/
+.trae/
+.workbuddy/
+*.iml
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+*~
+
+# ---- 操作系统 ----
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.lnk
+$RECYCLE.BIN/

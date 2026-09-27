@@ -1,0 +1,27 @@
+{
+  "name": "knowledgebase-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "知识库管理平台 - 多源知识维护 / 四维权限鉴权 / AI 鉴权检索问答 / 运营看板 / 知识自进化沉淀",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js --reset",
+    "smoke": "node scripts/smoke-test.js",
+    "check:templates": "node scripts/check-templates.js",
+    "browser": "node scripts/browser-check.js",
+    "verify": "node scripts/check-templates.js && node scripts/smoke-test.js && node scripts/browser-check.js",
+    "verify:full": "node scripts/check-templates.js && node scripts/smoke-test.js && node scripts/browser-check.js --strict"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mammoth": "^1.8.0",
+    "multer": "^2.0.1",
+    "pdfjs-dist": "^3.11.174"
+  }
+}

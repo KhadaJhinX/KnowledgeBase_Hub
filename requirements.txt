@@ -1,0 +1,20 @@
+# 知源 · 企业知识库管理平台 —— Python 后端依赖
+#
+# 安装：pip install -r requirements.txt
+#
+# 说明：RAG 检索、向量嵌入、BM25、RRF/MMR 融合、四维鉴权引擎、JWT、口令散列、
+#      ZIP/PDF/DOCX 生成等核心能力全部基于 Python 标准库实现，无第三方算法依赖。
+#      下列依赖仅用于 HTTP 服务与文档解析。
+
+# ---- Web 框架与 ASGI 服务 ----
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+starlette==0.38.6
+python-multipart==0.0.9        # 文件上传（multipart/form-data）
+
+# ---- HTTP 客户端（调用远端大模型 / 模型连通性测试）----
+httpx==0.27.2
+
+# ---- 文档解析 ----
+PyPDF2==3.0.1                  # PDF 文本抽取（异常时自动降级为内置内容流解析器）
+python-docx==1.1.2             # .docx 文本抽取（缺失时自动降级为内置 OOXML 解析器）
