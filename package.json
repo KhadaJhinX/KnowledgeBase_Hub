@@ -1,0 +1,18 @@
+{
+  "name": "knowledgebase-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "知源 · 企业知识库管理平台 —— 后端已改为 Python / FastAPI；此处仅保留用 Node 编写的验收脚本（无第三方依赖）",
+  "scripts": {
+    "check:templates": "node scripts/check-templates.js",
+    "smoke": "node scripts/smoke-test.js",
+    "browser": "node scripts/browser-check.js",
+    "verify": "node scripts/check-templates.js && node scripts/smoke-test.js && node scripts/browser-check.js",
+    "verify:full": "node scripts/check-templates.js && node scripts/smoke-test.js && node scripts/browser-check.js --strict",
+    "legacy:start": "cd legacy-node && npm start",
+    "legacy:seed": "cd legacy-node && npm run seed"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}

@@ -1,0 +1,595 @@
+{
+  "summary": {
+    "count": 20,
+    "average": {
+      "contextPrecision": 0.8203,
+      "contextRecall": 0.9631,
+      "faithfulness": 0.6341,
+      "answerRelevancy": 0.5119,
+      "answerCorrectness": 0.4742
+    },
+    "overall": 0.6807,
+    "mode": "heuristic",
+    "weakest": "answerCorrectness"
+  },
+  "badCases": [
+    {
+      "question": "国内一类城市普通员工的住宿费报销标准是多少",
+      "category": "财务报销",
+      "expectDoc": "差旅费用报销标准（2026 版）",
+      "answer": "已从知识库中检索到 4 个**您有权访问**的知识单元，结合《差旅费用报销标准（2026 版）》为您整理如下：\n\n**核心结论**\n\n- 住宿费按出差人员职级与城市类别执行限额标准，超出部分由个人承担。 [1]\n- 本标准适用于集团及各子公司全体正式员工的国内、国外公务出差费用报销。 [3]\n- 因公司统一安排会议住宿的，按会议通知标准实报实销，不受上表限制。 [1]\n\n**详细说明**\n\n1. 同性别同职级员工同行出差，应安排合住标准间，按一间房的标准报销。 [1]\n2. 住宿费必须提供增值税专用发票或电子发票，发票抬头须为「公司全称」，纳税人识别号须与公司一致。 [4]\n3. 自驾：经审批",
+      "contexts": 4,
+      "status": "ok",
+      "scores": {
+        "contextPrecision": 0.4444,
+        "contextRecall": 0.9167,
+        "faithfulness": 0.8621,
+        "answerRelevancy": 0.6108,
+        "answerCorrectness": 0.5314
+      },
+      "overall": 0.6731,
+      "mode": "heuristic",
+      "diagnosis": "噪声偏多：有用切片被无关切片稀释（减小切片或启用精排）"
+    },
+    {
+      "question": "出差补贴国内一类城市每天多少钱",
+      "category": "财务报销",
+      "expectDoc": "差旅费用报销标准（2026 版）",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《差旅费用报销标准（2026 版）》为您整理如下：\n\n**核心结论**\n\n- 出差补贴按自然日计算，出发当日与返回当日各按半天计发。 [1]\n- 自驾：经审批自驾出差的，按实际里程每公里 1.2 元补贴过路费与油费，不再另行报销交通费。 [1]\n- 住宿费按出差人员职级与城市类别执行限额标准，超出部分由个人承担。 [2]\n\n**详细说明**\n\n1. 同性别同职级员工同行出差，应安排合住标准间，按一间房的标准报销。 [2]\n\n**关键标准速查**\n\n> 来源：《差旅费用报销标准（2026 版）》\n\n| 地区 | 补贴标准 |\n| 国内一",
+      "contexts": 2,
+      "status": "ok",
+      "scores": {
+        "contextPrecision": 0.6875,
+        "contextRecall": 0.875,
+        "faithfulness": 0.8261,
+        "answerRelevancy": 0.5037,
+        "answerCorrectness": 0.4809
+      },
+      "overall": 0.6746,
+      "mode": "heuristic",
+      "diagnosis": "证据没问题但吻合度低：回答太啰嗦或要点发散（修改生成提示词）"
+    },
+    {
+      "question": "国外出差需要谁审批",
+      "category": "财务报销",
+      "expectDoc": "差旅费用报销标准（2026 版）",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《差旅费用报销标准（2026 版）》为您整理如下：\n\n**核心结论**\n\n- 实习生、外包人员出差需由用人部门总监审批后参照执行。 [1]\n- 本标准适用于集团及各子公司全体正式员工的国内、国外公务出差费用报销。 [1]\n- 自驾：经审批自驾出差的，按实际里程每公里 1.2 元补贴过路费与油费，不再另行报销交通费。 [2]\n\n**详细说明**\n\n1. 出差补贴按自然日计算，出发当日与返回当日各按半天计发。 [2]\n2. 员工出差前须在 OA 系统提交《出差申请单》，注明出差事由、目的地、起止日期与预算金额。 [1]\n\n**关键标准速查",
+      "contexts": 2,
+      "status": "ok",
+      "scores": {
+        "contextPrecision": 0.6429,
+        "contextRecall": 1.0,
+        "faithfulness": 0.8,
+        "answerRelevancy": 0.5333,
+        "answerCorrectness": 0.2176
+      },
+      "overall": 0.6388,
+      "mode": "heuristic",
+      "diagnosis": "证据没问题但吻合度低：回答太啰嗦或要点发散（修改生成提示词）"
+    },
+    {
+      "question": "累计工作满 15 年的员工年假有几天",
+      "category": "人力资源",
+      "expectDoc": "员工年假与假期管理办法",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《员工年假与假期管理办法》为您整理如下：\n\n**核心结论**\n\n- 员工累计工作年限与对应年假天数如下： [1]\n- 公司安排的统一放假（如春节长假）优先冲抵员工年假。 [2]\n- 满 20 年及以上：15 天。 [1]\n\n**详细说明**\n\n1. 年假应在当年度内使用完毕，因工作需要未使用的，经部门负责人与人力资源部批准可结转至次年第一季度，逾期作废。 [2]\n2. 本办法适用于与公司签订劳动合同的全体正式员工，试用期员工转正后当年度年假按转正之日起折算。 [1]\n3. 不满 20 年：10 天； [2]\n4. 年假以天为单位，最小",
+      "contexts": 2,
+      "status": "ok",
+      "scores": {
+        "contextPrecision": 0.8077,
+        "contextRecall": 0.9231,
+        "faithfulness": 0.5625,
+        "answerRelevancy": 0.5406,
+        "answerCorrectness": 0.4746
+      },
+      "overall": 0.6617,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）"
+    },
+    {
+      "question": "陪产假有多少天",
+      "category": "人力资源",
+      "expectDoc": "员工年假与假期管理办法",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《员工年假与假期管理办法》为您整理如下：\n\n**核心结论**\n\n- 陪产假：15 个自然日。 [1]\n- 产假：158 天（含国家规定 98 天与地方奖励 60 天），难产增加 15 天，多胞胎每多一胎增加 15 天。 [1]\n- 员工请假须提前在 OA 系统提交申请，1 天以内由直属主管审批，3 天以内由部门负责人审批，3 天以上须由分管副总审批并抄送人力资源部备案。 [2]",
+      "contexts": 2,
+      "status": "ok",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.625,
+        "answerRelevancy": 0.4364,
+        "answerCorrectness": 0.5747
+      },
+      "overall": 0.7272,
+      "mode": "heuristic",
+      "diagnosis": "证据没问题但吻合度低：回答太啰嗦或要点发散（修改生成提示词）"
+    },
+    {
+      "question": "生鲜商品签收后多久内要申请售后",
+      "category": "客服售后",
+      "expectDoc": "生鲜食品退换货处理规范",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《生鲜食品退换货处理规范》为您整理如下：\n\n**核心结论**\n\n- 生鲜商品签收后请在 48 小时内完成验收并申请售后。 [1]\n- 本规范适用于全渠道（APP、小程序、线下门店、第三方平台）销售的生鲜类商品，包括水果、蔬菜、肉禽蛋品、水产海鲜、乳制品及冷冻食品。 [1]\n- 超过 48 小时提出的破损、变质类申请，需提供开箱视频方可受理。 [1]",
+      "contexts": 1,
+      "status": "ok",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.375,
+        "answerRelevancy": 0.6559,
+        "answerCorrectness": 0.6205
+      },
+      "overall": 0.7303,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）"
+    },
+    {
+      "question": "客服主管的单笔赔付上限是多少",
+      "category": "客服售后",
+      "expectDoc": "客户投诉升级与赔付标准",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《客户投诉升级与赔付标准》为您整理如下：\n\n**核心结论**\n\n- 前台客服 -> 客服组长 -> 客服主管 -> 客服中心负责人 -> 分管副总。 [1]",
+      "contexts": 1,
+      "status": "ok",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.5,
+        "answerRelevancy": 0.4783,
+        "answerCorrectness": 0.3833
+      },
+      "overall": 0.6723,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）"
+    },
+    {
+      "question": "客户信息禁止导出到哪些地方",
+      "category": "合规安全",
+      "expectDoc": "销售部客户信息保密规定",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《销售部客户信息保密规定》为您整理如下：\n\n**核心结论**\n\n- 阅客户信息，须提交《客户信息查阅申请单》，由销售部负责人与法务部双签批准。 [1]\n- - 技术支持、售后服务人员仅可查看履约所必需的客户联系信息，不得查看价格与返点数据。 [1]",
+      "contexts": 1,
+      "status": "ok",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.6667,
+        "answerRelevancy": 0.2274,
+        "answerCorrectness": 0.1533
+      },
+      "overall": 0.6095,
+      "mode": "heuristic",
+      "diagnosis": "证据没问题但吻合度低：回答太啰嗦或要点发散（修改生成提示词）"
+    },
+    {
+      "question": "应收账款逾期多少天不计入当季回款",
+      "category": "销售管理",
+      "expectDoc": "区域销售返点核算细则（华北区专用）",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《区域销售返点核算细则（华北区专用）》为您整理如下：\n\n**核心结论**\n\n- 应收账款逾期超过 90 天的订单，不计入当季回款额，待款项到账后计入到账季度。 [1]",
+      "contexts": 1,
+      "status": "ok",
+      "scores": {
+        "contextPrecision": 0.9722,
+        "contextRecall": 0.9722,
+        "faithfulness": 0.25,
+        "answerRelevancy": 0.8214,
+        "answerCorrectness": 0.6943
+      },
+      "overall": 0.742,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）"
+    },
+    {
+      "question": "系统口令的复杂度要求是什么",
+      "category": "合规安全",
+      "expectDoc": "信息安全与数据分级管理规范",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《信息安全与数据分级管理规范》为您整理如下：\n\n检索到的授权资料与您的提问相关性偏低，暂时无法给出确切结论。\n\n> 该问题已记入知识缺口清单，建议知识管理员补充对应文档后再次提问。",
+      "contexts": 1,
+      "status": "low_conf",
+      "scores": {
+        "contextPrecision": 0.9783,
+        "contextRecall": 0.9783,
+        "faithfulness": 0.0,
+        "answerRelevancy": 0.0254,
+        "answerCorrectness": 0.0327
+      },
+      "overall": 0.4029,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）"
+    },
+    {
+      "question": "L4 核心机密包含哪些数据",
+      "category": "合规安全",
+      "expectDoc": "信息安全与数据分级管理规范",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《信息安全与数据分级管理规范》为您整理如下：\n\n**核心结论**\n\n- 公司数据按敏感程度分为四级： [1]\n\n**关键标准速查**\n\n> 来源：《信息安全与数据分级管理规范》\n\n| 级别 | 名称 | 典型数据 | 访问范围 |\n| L1 | 公开数据 | 官网内容、公开产品介绍、招聘信息 | 全员及外部 |\n| L2 | 内部数据 | 内部流程、培训材料、常规制度 | 全体员工 |\n| L3 | 敏感数据 | 客户信息、合同条款、成本数据、财务明细 | 授权部门与岗位 |\n| L4 | 核心机密 | 高管薪酬、并购信息、核心算法、",
+      "contexts": 2,
+      "status": "ok",
+      "scores": {
+        "contextPrecision": 0.5303,
+        "contextRecall": 0.9091,
+        "faithfulness": 0.7,
+        "answerRelevancy": 0.3789,
+        "answerCorrectness": 0.551
+      },
+      "overall": 0.6139,
+      "mode": "heuristic",
+      "diagnosis": "各项均衡，无明显短板"
+    },
+    {
+      "question": "敏感数据访问日志需要保留多久",
+      "category": "合规安全",
+      "expectDoc": "信息安全与数据分级管理规范",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《信息安全与数据分级管理规范》为您整理如下：\n\n**核心结论**\n\n- 客户信息、合同条款、成本数据、财务明细 | 授权部门与岗位 | [1]",
+      "contexts": 2,
+      "status": "ok",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.3333,
+        "answerRelevancy": 0.25,
+        "answerCorrectness": 0.1525
+      },
+      "overall": 0.5472,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）"
+    }
+  ],
+  "results": [
+    {
+      "question": "国内一类城市普通员工的住宿费报销标准是多少",
+      "category": "财务报销",
+      "expectDoc": "差旅费用报销标准（2026 版）",
+      "answer": "已从知识库中检索到 4 个**您有权访问**的知识单元，结合《差旅费用报销标准（2026 版）》为您整理如下：\n\n**核心结论**\n\n- 住宿费按出差人员职级与城市类别执行限额标准，超出部分由个人承担。 [1]\n- 本标准适用于集团及各子公司全体正式员工的国内、国外公务出差费用报销。 [3]\n- 因公司统一安排会议住宿的，按会议通知标准实报实销，不受上表限制。 [1]\n\n**详细说明**\n\n1. 同性别同职级员工同行出差，应安排合住标准间，按一间房的标准报销。 [1]\n2. 住宿费必须提供增值税专用发票或电子发票，发票抬头须为「公司全称」，纳税人识别号须与公司一致。 [4]\n3. 自驾：经审批",
+      "contexts": 4,
+      "status": "ok",
+      "overall": 0.6731,
+      "mode": "heuristic",
+      "diagnosis": "噪声偏多：有用切片被无关切片稀释（减小切片或启用精排）",
+      "scores": {
+        "contextPrecision": 0.4444,
+        "contextRecall": 0.9167,
+        "faithfulness": 0.8621,
+        "answerRelevancy": 0.6108,
+        "answerCorrectness": 0.5314
+      }
+    },
+    {
+      "question": "出差补贴国内一类城市每天多少钱",
+      "category": "财务报销",
+      "expectDoc": "差旅费用报销标准（2026 版）",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《差旅费用报销标准（2026 版）》为您整理如下：\n\n**核心结论**\n\n- 出差补贴按自然日计算，出发当日与返回当日各按半天计发。 [1]\n- 自驾：经审批自驾出差的，按实际里程每公里 1.2 元补贴过路费与油费，不再另行报销交通费。 [1]\n- 住宿费按出差人员职级与城市类别执行限额标准，超出部分由个人承担。 [2]\n\n**详细说明**\n\n1. 同性别同职级员工同行出差，应安排合住标准间，按一间房的标准报销。 [2]\n\n**关键标准速查**\n\n> 来源：《差旅费用报销标准（2026 版）》\n\n| 地区 | 补贴标准 |\n| 国内一",
+      "contexts": 2,
+      "status": "ok",
+      "overall": 0.6746,
+      "mode": "heuristic",
+      "diagnosis": "证据没问题但吻合度低：回答太啰嗦或要点发散（修改生成提示词）",
+      "scores": {
+        "contextPrecision": 0.6875,
+        "contextRecall": 0.875,
+        "faithfulness": 0.8261,
+        "answerRelevancy": 0.5037,
+        "answerCorrectness": 0.4809
+      }
+    },
+    {
+      "question": "国外出差需要谁审批",
+      "category": "财务报销",
+      "expectDoc": "差旅费用报销标准（2026 版）",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《差旅费用报销标准（2026 版）》为您整理如下：\n\n**核心结论**\n\n- 实习生、外包人员出差需由用人部门总监审批后参照执行。 [1]\n- 本标准适用于集团及各子公司全体正式员工的国内、国外公务出差费用报销。 [1]\n- 自驾：经审批自驾出差的，按实际里程每公里 1.2 元补贴过路费与油费，不再另行报销交通费。 [2]\n\n**详细说明**\n\n1. 出差补贴按自然日计算，出发当日与返回当日各按半天计发。 [2]\n2. 员工出差前须在 OA 系统提交《出差申请单》，注明出差事由、目的地、起止日期与预算金额。 [1]\n\n**关键标准速查",
+      "contexts": 2,
+      "status": "ok",
+      "overall": 0.6388,
+      "mode": "heuristic",
+      "diagnosis": "证据没问题但吻合度低：回答太啰嗦或要点发散（修改生成提示词）",
+      "scores": {
+        "contextPrecision": 0.6429,
+        "contextRecall": 1.0,
+        "faithfulness": 0.8,
+        "answerRelevancy": 0.5333,
+        "answerCorrectness": 0.2176
+      }
+    },
+    {
+      "question": "出差结束后多久必须提交报销单据",
+      "category": "财务报销",
+      "expectDoc": "差旅费用报销标准（2026 版）",
+      "answer": "已从知识库中检索到 3 个**您有权访问**的知识单元，结合《差旅费用报销标准（2026 版）》为您整理如下：\n\n**核心结论**\n\n- 出差结束后 15 个工作日内须提交报销单据，逾期超过 30 天的须由部门负责人书面说明原因。 [1]\n- 市内交通：出差期间市内交通费按实际发生额报销，单日上限 150 元，需提供行程记录或发票。 [3]\n- 员工出差前须在 OA 系统提交《出差申请单》，注明出差事由、目的地、起止日期与预算金额。 [2]\n\n**详细说明**\n\n1. 报销单须经部门负责人、财务复核岗、财务经理三级审批后方可付款，通常 5 个工作日内到账。 [1]\n2. 自驾：经审批自驾出差的",
+      "contexts": 3,
+      "status": "ok",
+      "overall": 0.7294,
+      "mode": "heuristic",
+      "diagnosis": "各项均衡，无明显短板",
+      "scores": {
+        "contextPrecision": 0.6061,
+        "contextRecall": 1.0,
+        "faithfulness": 0.8261,
+        "answerRelevancy": 0.6148,
+        "answerCorrectness": 0.6002
+      }
+    },
+    {
+      "question": "自驾出差按什么标准补贴",
+      "category": "财务报销",
+      "expectDoc": "差旅费用报销标准（2026 版）",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《差旅费用报销标准（2026 版）》为您整理如下：\n\n**核心结论**\n\n- 自驾：经审批自驾出差的，按实际里程每公里 1.2 元补贴过路费与油费，不再另行报销交通费。 [1]\n- 出差补贴按自然日计算，出发当日与返回当日各按半天计发。 [1]\n- 同性别同职级员工同行出差，应安排合住标准间，按一间房的标准报销。 [2]\n\n**详细说明**\n\n1. 市内交通：出差期间市内交通费按实际发生额报销，单日上限 150 元，需提供行程记录或发票。 [2]\n2. 因公司统一安排会议住宿的，按会议通知标准实报实销，不受上表限制。 [2]\n\n**关",
+      "contexts": 2,
+      "status": "ok",
+      "overall": 0.7633,
+      "mode": "heuristic",
+      "diagnosis": "各项均衡，无明显短板",
+      "scores": {
+        "contextPrecision": 0.9778,
+        "contextRecall": 0.9778,
+        "faithfulness": 0.75,
+        "answerRelevancy": 0.5,
+        "answerCorrectness": 0.6111
+      }
+    },
+    {
+      "question": "累计工作满 15 年的员工年假有几天",
+      "category": "人力资源",
+      "expectDoc": "员工年假与假期管理办法",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《员工年假与假期管理办法》为您整理如下：\n\n**核心结论**\n\n- 员工累计工作年限与对应年假天数如下： [1]\n- 公司安排的统一放假（如春节长假）优先冲抵员工年假。 [2]\n- 满 20 年及以上：15 天。 [1]\n\n**详细说明**\n\n1. 年假应在当年度内使用完毕，因工作需要未使用的，经部门负责人与人力资源部批准可结转至次年第一季度，逾期作废。 [2]\n2. 本办法适用于与公司签订劳动合同的全体正式员工，试用期员工转正后当年度年假按转正之日起折算。 [1]\n3. 不满 20 年：10 天； [2]\n4. 年假以天为单位，最小",
+      "contexts": 2,
+      "status": "ok",
+      "overall": 0.6617,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）",
+      "scores": {
+        "contextPrecision": 0.8077,
+        "contextRecall": 0.9231,
+        "faithfulness": 0.5625,
+        "answerRelevancy": 0.5406,
+        "answerCorrectness": 0.4746
+      }
+    },
+    {
+      "question": "年假的最小休假单位是多少",
+      "category": "人力资源",
+      "expectDoc": "员工年假与假期管理办法",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《员工年假与假期管理办法》为您整理如下：\n\n**核心结论**\n\n- 年假以天为单位，最小休假单位为半天。 [1]\n- 公司安排的统一放假（如春节长假）优先冲抵员工年假。 [1]\n- 年假应在当年度内使用完毕，因工作需要未使用的，经部门负责人与人力资源部批准可结转至次年第一季度，逾期作废。 [1]",
+      "contexts": 1,
+      "status": "ok",
+      "overall": 0.7812,
+      "mode": "heuristic",
+      "diagnosis": "各项均衡，无明显短板",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.75,
+        "answerRelevancy": 0.5475,
+        "answerCorrectness": 0.6084
+      }
+    },
+    {
+      "question": "病假期间工资如何计发",
+      "category": "人力资源",
+      "expectDoc": "员工年假与假期管理办法",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《员工年假与假期管理办法》为您整理如下：\n\n**核心结论**\n\n- 病假：凭二级以上医院证明，病假期间工资按基本工资的 70% 计发。 [1]\n- 公司安排的统一放假（如春节长假）优先冲抵员工年假。 [1]\n- 年假应在当年度内使用完毕，因工作需要未使用的，经部门负责人与人力资源部批准可结转至次年第一季度，逾期作废。 [1]",
+      "contexts": 1,
+      "status": "ok",
+      "overall": 0.811,
+      "mode": "heuristic",
+      "diagnosis": "各项均衡，无明显短板",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.75,
+        "answerRelevancy": 0.6333,
+        "answerCorrectness": 0.6716
+      }
+    },
+    {
+      "question": "陪产假有多少天",
+      "category": "人力资源",
+      "expectDoc": "员工年假与假期管理办法",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《员工年假与假期管理办法》为您整理如下：\n\n**核心结论**\n\n- 陪产假：15 个自然日。 [1]\n- 产假：158 天（含国家规定 98 天与地方奖励 60 天），难产增加 15 天，多胞胎每多一胎增加 15 天。 [1]\n- 员工请假须提前在 OA 系统提交申请，1 天以内由直属主管审批，3 天以内由部门负责人审批，3 天以上须由分管副总审批并抄送人力资源部备案。 [2]",
+      "contexts": 2,
+      "status": "ok",
+      "overall": 0.7272,
+      "mode": "heuristic",
+      "diagnosis": "证据没问题但吻合度低：回答太啰嗦或要点发散（修改生成提示词）",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.625,
+        "answerRelevancy": 0.4364,
+        "answerCorrectness": 0.5747
+      }
+    },
+    {
+      "question": "生鲜商品签收后多久内要申请售后",
+      "category": "客服售后",
+      "expectDoc": "生鲜食品退换货处理规范",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《生鲜食品退换货处理规范》为您整理如下：\n\n**核心结论**\n\n- 生鲜商品签收后请在 48 小时内完成验收并申请售后。 [1]\n- 本规范适用于全渠道（APP、小程序、线下门店、第三方平台）销售的生鲜类商品，包括水果、蔬菜、肉禽蛋品、水产海鲜、乳制品及冷冻食品。 [1]\n- 超过 48 小时提出的破损、变质类申请，需提供开箱视频方可受理。 [1]",
+      "contexts": 1,
+      "status": "ok",
+      "overall": 0.7303,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.375,
+        "answerRelevancy": 0.6559,
+        "answerCorrectness": 0.6205
+      }
+    },
+    {
+      "question": "生鲜严重破损如何赔付",
+      "category": "客服售后",
+      "expectDoc": "生鲜食品退换货处理规范",
+      "answer": "已从知识库中检索到 3 个**您有权访问**的知识单元，结合《生鲜食品退换货处理规范》为您整理如下：\n\n**核心结论**\n\n- 申请生鲜破损售后超过 5 次的，将触发风控复核，需客服主管人工审核。 [2]\n- 因快递暴力分拣导致的破损，责任归属承运方，平台先行赔付后向承运方追偿，用户无需介入。 [2]\n- 客服受理生鲜破损售后时，应先安抚用户情绪，致歉并说明处理时效，不得要求用户自行承担运费，不得以「已签收」为由拒绝受理。 [2]\n\n**详细说明**\n\n1. 超过 48 小时提出的破损、变质类申请，需提供开箱视频方可受理。 [3]\n2. 生鲜商品签收后请在 48 小时内完成验收并申请售后。 [",
+      "contexts": 3,
+      "status": "ok",
+      "overall": 0.6614,
+      "mode": "heuristic",
+      "diagnosis": "各项均衡，无明显短板",
+      "scores": {
+        "contextPrecision": 0.5064,
+        "contextRecall": 0.8846,
+        "faithfulness": 0.8333,
+        "answerRelevancy": 0.5778,
+        "answerCorrectness": 0.5049
+      }
+    },
+    {
+      "question": "生鲜整单变质如何赔付",
+      "category": "客服售后",
+      "expectDoc": "生鲜食品退换货处理规范",
+      "answer": "已从知识库中检索到 3 个**您有权访问**的知识单元，结合《生鲜食品退换货处理规范》为您整理如下：\n\n**核心结论**\n\n- 超过 48 小时提出的破损、变质类申请，需提供开箱视频方可受理。 [3]\n- 生鲜商品签收后请在 48 小时内完成验收并申请售后。 [3]\n- 同一用户 30 天内申请生鲜破损售后超过 5 次的，将触发风控复核，需客服主管人工审核。 [1]\n\n**详细说明**\n\n1. 因快递暴力分拣导致的破损，责任归属承运方，平台先行赔付后向承运方追偿，用户无需介入。 [1]\n2. 客服将在 2 小时内完成审核，审核通过后原路退回款项，一般 1 至 3 个工作日到账，生鲜品类不要求寄",
+      "contexts": 3,
+      "status": "ok",
+      "overall": 0.718,
+      "mode": "heuristic",
+      "diagnosis": "证据没问题但吻合度低：回答太啰嗦或要点发散（修改生成提示词）",
+      "scores": {
+        "contextPrecision": 0.7111,
+        "contextRecall": 0.9667,
+        "faithfulness": 0.8182,
+        "answerRelevancy": 0.5778,
+        "answerCorrectness": 0.5164
+      }
+    },
+    {
+      "question": "一级投诉的首次响应时限是多久",
+      "category": "客服售后",
+      "expectDoc": "客户投诉升级与赔付标准",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《客户投诉升级与赔付标准》、《区域销售返点核算细则（华北区专用）》为您整理如下：\n\n**核心结论**\n\n- 季度返点于次季度首月 20 日前随工资发放，个税由公司代扣代缴。 [2]\n\n**关键标准速查**\n\n> 来源：《客户投诉升级与赔付标准》\n\n| 等级 | 定义 | 首次响应时限 | 处理时限 |\n| 一级（重大） | 涉及人身安全、媒体曝光、群体投诉、监管介入 | 15 分钟 | 4 小时 |\n| 二级（严重） | 涉及较大金额争议、多次未解决、用户明确表示投诉平台 | 30 分钟 | 8 小时 |\n| 三级（一般） | 商品质",
+      "contexts": 2,
+      "status": "ok",
+      "overall": 0.6635,
+      "mode": "heuristic",
+      "diagnosis": "各项均衡，无明显短板",
+      "scores": {
+        "contextPrecision": 0.5909,
+        "contextRecall": 0.9091,
+        "faithfulness": 0.7273,
+        "answerRelevancy": 0.5391,
+        "answerCorrectness": 0.5512
+      }
+    },
+    {
+      "question": "客服主管的单笔赔付上限是多少",
+      "category": "客服售后",
+      "expectDoc": "客户投诉升级与赔付标准",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《客户投诉升级与赔付标准》为您整理如下：\n\n**核心结论**\n\n- 前台客服 -> 客服组长 -> 客服主管 -> 客服中心负责人 -> 分管副总。 [1]",
+      "contexts": 1,
+      "status": "ok",
+      "overall": 0.6723,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.5,
+        "answerRelevancy": 0.4783,
+        "answerCorrectness": 0.3833
+      }
+    },
+    {
+      "question": "客户信息禁止导出到哪些地方",
+      "category": "合规安全",
+      "expectDoc": "销售部客户信息保密规定",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《销售部客户信息保密规定》为您整理如下：\n\n**核心结论**\n\n- 阅客户信息，须提交《客户信息查阅申请单》，由销售部负责人与法务部双签批准。 [1]\n- - 技术支持、售后服务人员仅可查看履约所必需的客户联系信息，不得查看价格与返点数据。 [1]",
+      "contexts": 1,
+      "status": "ok",
+      "overall": 0.6095,
+      "mode": "heuristic",
+      "diagnosis": "证据没问题但吻合度低：回答太啰嗦或要点发散（修改生成提示词）",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.6667,
+        "answerRelevancy": 0.2274,
+        "answerCorrectness": 0.1533
+      }
+    },
+    {
+      "question": "季度回款超过 1000 万元部分的返点比例是多少",
+      "category": "销售管理",
+      "expectDoc": "区域销售返点核算细则（华北区专用）",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《区域销售返点核算细则（华北区专用）》为您整理如下：\n\n**核心结论**\n\n- 超过 1000 万元部分，返点比例 5%。 [1]\n- 季度回款额低于 300 万元的，返点比例 1.5%； [1]\n- 返点按季度累计阶梯递进计算，不适用超额累进之外的重复计算。 [1]\n\n**详细说明**\n\n1. 本细则适用于华北销售大区（含北京、天津、河北、山西、内蒙古）全体销售人员的返点核算。 [1]",
+      "contexts": 1,
+      "status": "ok",
+      "overall": 0.7933,
+      "mode": "heuristic",
+      "diagnosis": "证据没问题但吻合度低：回答太啰嗦或要点发散（修改生成提示词）",
+      "scores": {
+        "contextPrecision": 0.95,
+        "contextRecall": 0.95,
+        "faithfulness": 0.7273,
+        "answerRelevancy": 0.785,
+        "answerCorrectness": 0.5544
+      }
+    },
+    {
+      "question": "应收账款逾期多少天不计入当季回款",
+      "category": "销售管理",
+      "expectDoc": "区域销售返点核算细则（华北区专用）",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《区域销售返点核算细则（华北区专用）》为您整理如下：\n\n**核心结论**\n\n- 应收账款逾期超过 90 天的订单，不计入当季回款额，待款项到账后计入到账季度。 [1]",
+      "contexts": 1,
+      "status": "ok",
+      "overall": 0.742,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）",
+      "scores": {
+        "contextPrecision": 0.9722,
+        "contextRecall": 0.9722,
+        "faithfulness": 0.25,
+        "answerRelevancy": 0.8214,
+        "answerCorrectness": 0.6943
+      }
+    },
+    {
+      "question": "系统口令的复杂度要求是什么",
+      "category": "合规安全",
+      "expectDoc": "信息安全与数据分级管理规范",
+      "answer": "已从知识库中检索到 1 个**您有权访问**的知识单元，结合《信息安全与数据分级管理规范》为您整理如下：\n\n检索到的授权资料与您的提问相关性偏低，暂时无法给出确切结论。\n\n> 该问题已记入知识缺口清单，建议知识管理员补充对应文档后再次提问。",
+      "contexts": 1,
+      "status": "low_conf",
+      "overall": 0.4029,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）",
+      "scores": {
+        "contextPrecision": 0.9783,
+        "contextRecall": 0.9783,
+        "faithfulness": 0.0,
+        "answerRelevancy": 0.0254,
+        "answerCorrectness": 0.0327
+      }
+    },
+    {
+      "question": "L4 核心机密包含哪些数据",
+      "category": "合规安全",
+      "expectDoc": "信息安全与数据分级管理规范",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《信息安全与数据分级管理规范》为您整理如下：\n\n**核心结论**\n\n- 公司数据按敏感程度分为四级： [1]\n\n**关键标准速查**\n\n> 来源：《信息安全与数据分级管理规范》\n\n| 级别 | 名称 | 典型数据 | 访问范围 |\n| L1 | 公开数据 | 官网内容、公开产品介绍、招聘信息 | 全员及外部 |\n| L2 | 内部数据 | 内部流程、培训材料、常规制度 | 全体员工 |\n| L3 | 敏感数据 | 客户信息、合同条款、成本数据、财务明细 | 授权部门与岗位 |\n| L4 | 核心机密 | 高管薪酬、并购信息、核心算法、",
+      "contexts": 2,
+      "status": "ok",
+      "overall": 0.6139,
+      "mode": "heuristic",
+      "diagnosis": "各项均衡，无明显短板",
+      "scores": {
+        "contextPrecision": 0.5303,
+        "contextRecall": 0.9091,
+        "faithfulness": 0.7,
+        "answerRelevancy": 0.3789,
+        "answerCorrectness": 0.551
+      }
+    },
+    {
+      "question": "敏感数据访问日志需要保留多久",
+      "category": "合规安全",
+      "expectDoc": "信息安全与数据分级管理规范",
+      "answer": "已从知识库中检索到 2 个**您有权访问**的知识单元，结合《信息安全与数据分级管理规范》为您整理如下：\n\n**核心结论**\n\n- 客户信息、合同条款、成本数据、财务明细 | 授权部门与岗位 | [1]",
+      "contexts": 2,
+      "status": "ok",
+      "overall": 0.5472,
+      "mode": "heuristic",
+      "diagnosis": "忠实度低：答案存在上下文未支撑的陈述（收紧提示词 / 降低温度 / 允许拒答）",
+      "scores": {
+        "contextPrecision": 1.0,
+        "contextRecall": 1.0,
+        "faithfulness": 0.3333,
+        "answerRelevancy": 0.25,
+        "answerCorrectness": 0.1525
+      }
+    }
+  ]
+}
