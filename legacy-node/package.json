@@ -21,7 +21,7 @@
     "cors": "^2.8.5",
     "express": "^4.19.2",
     "mammoth": "^1.8.0",
-    "multer": "^2.0.1",
-    "pdfjs-dist": "^3.11.174"
+    "multer": "^2.5.0",
+    "pdfjs-dist": "^4.10.38"
   }
 }
